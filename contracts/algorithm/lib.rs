@@ -196,7 +196,7 @@ mod algorithm {
         }
     
         #[ink(message)]
-        /// Simulation to the simplest version of the routers selection algoritm in crosschain protocol
+        /// Simulation to the simplest version of the routers selection algoritm in cross-chain protocol
         /// 
         /// Call `random_register_routers` to add some simulation routers with fixed credibility, 
         /// which will be dynamically adjusted by *router evaluation* algorithm in product implementation.
